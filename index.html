@@ -74,6 +74,18 @@ p,blockquote{font-size:clamp(17px,1.56vw,22px);letter-spacing:-.014em;line-heigh
 .closing h2{font-size:clamp(60px,6.9vw,94px);line-height:1.03;letter-spacing:-.064em}
 footer{padding:0 0 max(42px,4.4vw);text-align:center}
 footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
+.credits{
+  display:flex;flex-direction:column;align-items:center;gap:.3em;
+  margin:clamp(48px,6vw,110px) 1em 0;
+}
+.credits .ink{
+  display:inline-block;position:static;width:1em;vertical-align:-.12em;
+  color:var(--pink);transform:rotate(-10deg);
+}
+.credits .ink path{vector-effect:none;stroke-width:2.5}
+.credits a{display:inline-block;white-space:nowrap;color:inherit;font-weight:700;text-decoration:none}
+.credits img{width:1.4em;height:1.4em;vertical-align:middle;border-radius:50%}
+.credits a:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:.25em}
 
 /* Paper, ink and a few strokes of highlighter. */
 .marked{display:inline-block;position:relative;isolation:isolate;white-space:nowrap}
@@ -131,6 +143,9 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
   .sky .ink{transition:opacity .48s ease-in-out,rotate .58s ease-in-out,color .54s ease-in-out,transform .35s ease}
   .sky:hover svg{transform:rotate(-9deg) scale(1.07)}
   .sky:active svg{transform:scale(.92)}
+  .credits img{transition:transform .2s ease-out}
+  .credits a:is(:hover,:focus-visible) img{transform:rotate(-9deg) scale(1.12)}
+  .credits a:last-of-type:is(:hover,:focus-visible) img{transform:rotate(9deg) scale(1.12)}
   .drawing .ink:not(.drawn) path{visibility:hidden}
   .ink.drawn path{animation:stroke var(--duration) var(--delay) ease-in-out both;stroke-dasharray:1.01 1.01}
   .ink.drawn path.wash{animation-name:shade;animation-timing-function:ease-out}
@@ -437,6 +452,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 </main>
 <footer>
   <strong><span class="brand">boardyard.</span> create like a god.</strong>
+  <p class="credits">
+    <span>with love <svg class="ink" viewBox="0 0 26 24" data-time="720" aria-hidden="true">
+      <path class="wash" d="M12 22C-9 1 7 -3 13 9C19 -9 36 4 12 22Z"/>
+      <path d="M12 21C7 17 -2 6 4 4Q9 1 13 10C14 -2 26 0 24 8Q23 14 12 22L8 16"/>
+    </svg>,</span>
+    <span><a href="https://murdho.com/"><img src="murdho.png" width="128" height="128" alt=""> murdho</a> &amp; <a href="https://github.com/ohdrum">ohdrum <img src="ohdrum.png" width="128" height="128" alt=""></a></span>
+  </p>
 </footer>
 <script>
 const root = document.documentElement
