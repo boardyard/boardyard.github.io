@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>boardyard</title>
+<title>boardyard. create like a god.</title>
 <meta name="description" content="Everyone gets to make software. With boardyard, it’s as easy as leaving a voice note.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
-<meta property="og:title" content="boardyard">
+<meta property="og:title" content="boardyard. create like a god.">
 <meta property="og:description" content="The joy of making things.">
-<meta property="og:image" content="https://boardyard.com/share.png">
-<meta property="og:image:alt" content="boardyard — create like a god">
+<meta property="og:image" content="https://boardyard.github.io/share.png">
+<meta property="og:image:alt" content="boardyard. create like a god.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22%23222327%22%3E%0A%20%20%3Ctitle%3Eboardyard%3C/title%3E%0A%20%20%3Cstyle%3E%40media%20%28prefers-color-scheme%3A%20dark%29%20%7B%20svg%20%7B%20fill%3A%20%23f8f8f6%3B%20%7D%20%7D%3C/style%3E%0A%20%20%3Cpath%20d%3D%22M4%2019Q4%206%2017%206H18Q24%206%2027%2012L41%2041Q43%2045%2043%2051V85Q43%2094%2034%2094H17Q4%2094%204%2081Z%22/%3E%0A%20%20%3Cpath%20d%3D%22M41%2013Q37.6%206%2045.5%206H69C92.5%206%2098%2031.4%2079%2040.25L65.9%2046.4Q58.9%2049.7%2055.4%2042.5Z%22/%3E%0A%20%20%3Cpath%20d%3D%22M55%2070.3Q55%2064.3%2061%2061.5L78.6%2053.3Q86%2049.85%2091%2056.5C103%2072.5%2094%2094%2074%2094H64Q55%2094%2055%2085Z%22/%3E%0A%3C/svg%3E%0A">
 <script>
@@ -96,13 +96,13 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
 }
 .sky:focus-visible{outline:2px solid var(--blue);outline-offset:10px}
 .sky .ink{inset:0;width:100%;height:100%;color:var(--gold);transform:rotate(9deg)}
-.moon{display:none}
+.moon{opacity:0;rotate:-18deg}
 @media (prefers-color-scheme:dark) {
-  :root:not([data-theme]) .sun{display:none}
-  :root:not([data-theme]) .moon{display:block}
+  :root:not([data-theme]) .sun{opacity:0;rotate:18deg}
+  :root:not([data-theme]) .moon{opacity:1;rotate:0deg}
 }
-[data-theme="dark"] .sun{display:none}
-[data-theme="dark"] .moon{display:block}
+[data-theme="dark"] .sun{opacity:0;rotate:18deg}
+[data-theme="dark"] .moon{opacity:1;rotate:0deg}
 .wave{color:var(--violet);width:clamp(126px,15vw,216px);right:24%;top:25%;transform:rotate(-8deg)}
 .flight{color:var(--blue);width:min(17vw,310px);right:3.8%;top:26%;transform:rotate(-8deg)}
 .notes{color:var(--blue);width:clamp(146px,16vw,236px);left:16%;top:3%;transform:rotate(-8deg)}
@@ -124,7 +124,11 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
 .flourish{color:var(--blue);width:clamp(92px,12vw,200px);right:13%;top:35%;transform:rotate(9deg)}
 
 @media screen and (prefers-reduced-motion:no-preference) {
-  .sky svg{transition:transform .35s ease}
+  /* The ink changes more quickly than the paper to keep the words legible. */
+  :root{transition:background-color .58s ease-in-out,color .19s .18s ease-in-out}
+  .ink{transition:color .54s ease-in-out}
+  .notes .note,.notes .marks,.orbit path{transition:stroke .54s ease-in-out}
+  .sky .ink{transition:opacity .48s ease-in-out,rotate .58s ease-in-out,color .54s ease-in-out,transform .35s ease}
   .sky:hover svg{transform:rotate(-9deg) scale(1.07)}
   .sky:active svg{transform:scale(.92)}
   .drawing .ink:not(.drawn) path{visibility:hidden}
@@ -304,7 +308,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <path d="M55 70.3Q55 64.3 61 61.5L78.6 53.3Q86 49.85 91 56.5C103 72.5 94 94 74 94H64Q55 94 55 85Z"/>
       </g>
     </svg>
-    boardyard
+    boardyard.
   </div>
 </header>
 <main>
