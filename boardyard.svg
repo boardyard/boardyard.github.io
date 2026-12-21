@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="#222327">
+  <title>Boardyard</title>
+  <style>@media (prefers-color-scheme: dark) { svg { fill: #f8f8f6; } }</style>
+  <path d="M4 19Q4 6 17 6H18Q24 6 27 12L41 41Q43 45 43 51V85Q43 94 34 94H17Q4 94 4 81Z"/>
+  <path d="M41 13Q37.6 6 45.5 6H69C92.5 6 98 31.4 79 40.25L65.9 46.4Q58.9 49.7 55.4 42.5Z"/>
+  <path d="M55 70.3Q55 64.3 61 61.5L78.6 53.3Q86 49.85 91 56.5C103 72.5 94 94 74 94H64Q55 94 55 85Z"/>
+</svg>
