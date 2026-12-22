@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>boardyard. create like a god.</title>
-<meta name="description" content="I have an idea on a walk. I send boardyard a voice note describing what I want. On the way home, I’m already using it.">
+<meta name="description" content="I got an idea on a walk in the woods. I sent boardyard a voice note describing what I wanted. And on the way home, I was already using it.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
@@ -129,6 +129,11 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
 .signal{width:clamp(42px,5.2vw,86px);color:var(--pink);left:9%;top:33%;transform:rotate(-17deg)}
 .song{color:var(--green);width:clamp(90px,9vw,150px);left:60%;top:10%;transform:rotate(10deg)}
 .orbit{color:var(--violet);width:min(14vw,212px);right:6%;top:3%;transform:rotate(-8deg)}
+.ink.coffee{
+  position:static;width:2.5em;margin-top:.25em;
+  color:var(--violet);transform:rotate(-5deg);
+}
+.coffee path{vector-effect:none;stroke-width:6}
 .heart{color:var(--pink);width:clamp(74px,9vw,142px);left:16%;top:27%;transform:rotate(-15deg)}
 .rays{color:var(--gold);width:10%;left:101%;top:-13%}
 .line{color:var(--red);width:103%;left:-2%;top:98%}
@@ -154,7 +159,7 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
   @keyframes shade{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
 }
 @media screen and (min-width:701px) and (max-width:1000px){
-  .wave{right:13%}
+  .wave{right:9%}
   .flight,.flash,.signal,.ticks{display:none}
   .notes{left:10%}
   .radio{left:11%}
@@ -177,7 +182,7 @@ footer strong{font-size:clamp(19px,1.65vw,25px);letter-spacing:-.044em}
   .thought{padding:7.5vw 0}
   .thought h2{width:65%}
   .thought p,.thought blockquote{width:83%;margin-top:.65em;text-wrap:balance}
-  .voice br,.table br,.music br{display:none}
+  .voice br,.music br{display:none}
   .voice{--inset:6.5%}
   .table{--inset:7%}
   .mine{--inset:9%}
@@ -359,8 +364,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </section>
 
   <section class="thought voice">
-    <h2>I have an idea on a walk.</h2>
-    <p>I send <strong class="brand">boardyard</strong> a voice note describing what I want.<br> On the way home, I’m already using it.</p>
+    <h2>I got an idea on a walk in the woods.</h2>
+    <p>I sent <strong class="brand">boardyard</strong> a voice note describing what I wanted.<br> And on the way home, I was already using it.</p>
     <svg class="ink wave" data-time="1350" data-wait="270" viewBox="0 0 190 96" aria-hidden="true">
       <path class="wash" d="M17 49Q56 28 75 29Q157 31 182 55Q134 70 107 69Q53 77 17 49Z"/>
       <path d="M3 53L20 50Q26 28 30 58Q34 81 38 45Q43 3 45 39Q50 112 57 53C62 16 67 5 70 26C77 86 81 123 88 54Q94 -38 100 42C108 142 113 71 119 38Q126 -3 130 56C134 105 139 48 144 41Q148 33 153 56Q158 76 161 54L167 48L186 50"/>
@@ -373,8 +378,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   </section>
 
   <section class="thought table right">
-    <h2>Some ideas need a whole table.</h2>
-    <p>I put a sketch next to a photo on my board.<br> “This shape, with the colours from that sunset.”</p>
+    <h2>Some ideas need a whole board.</h2>
+    <p>I put a sketch next to a photo on my board.</p>
+    <blockquote>“This shape, with the colours from that sunset.”</blockquote>
     <svg class="ink notes" viewBox="0 0 184 154" aria-hidden="true">
       <path class="wash" style="color:var(--gold);opacity:.58" d="M41 94L18 98L7 19L93 6L99 41L48 44L45 95Z"/>
       <path d="M41 95L18 99Q20 76 8 18L94 6L99 41M9 19L94 4L97 12M54 46L60 57L80 23L93 39M20 75L43 31L55 52M19 74L44 69M64 28C54 33 53 21 61 20Q71 20 64 28"/>
@@ -406,8 +412,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
   <section class="thought music right">
     <h2>“Just for me” is reason enough.</h2>
-    <p>I make a playlist from my favourite radio station.</p>
-    <blockquote>“Add every song they play to my Spotify playlist.<br> Just make sure it’s the right track.”</blockquote>
+    <p>I made a playlist from my favourite radio station.</p>
+    <blockquote>“Add every song they play to my Spotify playlist.<br> And make sure it’s the right track.”</blockquote>
     <svg class="ink radio" data-time="1840" viewBox="0 0 222 178" aria-hidden="true">
       <path d="M26 61L196 57Q205 54 204 67L208 148Q211 162 198 162L27 166Q17 166 17 154L15 71Q14 61 23 61L50 61M17 68L8 76L10 158Q11 167 26 166M32 59L29 50L54 49L55 60M151 57L154 49L174 49L174 57M44 47L98 8L102 11L52 49M102 11L115 3"/>
       <path class="wash" d="M20 79L203 72L206 162L15 167L11 88Z"/>
@@ -421,7 +427,13 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
   <section class="thought quiet">
     <h2>The best tools disappear.</h2>
-    <p>My playlist grows while I sleep.<br> In the morning, I just press play.</p>
+    <p>My playlist grows while I sleep.<br> In the morning, I just press play.
+      <svg class="ink coffee" viewBox="0 0 124 120" aria-hidden="true" data-time="1000">
+        <path class="wash" d="M15 54Q46 40 95 52C94 108 24 122 15 54Z"/>
+        <path d="M16 53C12 39 94 37 96 50C98 64 19 67 16 53Q22 103 59 99C85 98 94 74 96 50M24 56Q50 45 87 54M95 60C125 39 126 80 88 81"/>
+        <path d="M31 87C-27 98 18 115 79 107Q91 106 103 101M9 102Q31 121 77 112M40 35C47 27 30 24 40 13M57 30C68 21 47 17 58 4M73 33Q80 28 74 20"/>
+      </svg>
+    </p>
     <svg class="ink song" viewBox="0 0 154 142" aria-hidden="true">
       <path d="M53 98C13 77 9 134 45 119C66 110 48 86 40 34L116 6L129 73C97 61 80 109 116 100C146 92 123 66 116 6L40 34L44 51L117 20L47 44M40 104Q18 120 54 104L30 116M119 78Q99 94 128 81L109 94"/>
       <path d="M9 63L20 76M28 52L31 66M104 116L97 136M125 114L129 130M139 106L150 113"/>
